@@ -1,11 +1,14 @@
 ### About me
 
 - 💻 Competitive programmer
-- 🥇 IOI 2022 gold medalist
-- 🥈 IOI 2021 silver medalist
-- ✏️ The Affiliated Senior High School of NTNU → National Taiwan Univeristy
-- 🌐 My blog: [WiwiHo 的廢文專區](https://www.wiwiho.me/)
-- ⌨️ Languages: C++, Kotlin, Python, Java
+  - 🥇 IOI 2022 gold medalist / 🥈 IOI 2021 silver medalist
+  - 🥇 2024 ICPC Asia Hanoi Regional Champion
+  - ICPC team: `ideograph_advantage` → `fruit_advantages`
+  - Universal Cup team: `baluteshih`
+- ✏️ The Affiliated Senior High School of NTNU (2019-2022) → National Taiwan University (2022-2026)
+- 🤔 Software Engineer at Google (2026-)
+- 🌐 My blog: [WiwiHo's Blog](https://www.wiwiho.me/)
+- ⌨️ Languages: C++, ~~Kotlin, Python, Java, TypeScript~~
 
 #### Online Judges
 
@@ -14,14 +17,8 @@
 
 ### Projects
 
-- [WiwiHo 的競程筆記](https://cp.wiwiho.me/)  
-  [![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=wiwiho&repo=cpnote-source)](https://github.com/wiwiho/cpnote-source)
-  
-### Stats
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=wiwiho&layout=compact)  
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=wiwiho&count_private=true)
-
+- [NTUCPC Guide](https://guide.ntucpc.org/)
+- [My Competitive Programming Library](https://owo.wiwiho.me/cplibrary/)
 
 
 <!--
